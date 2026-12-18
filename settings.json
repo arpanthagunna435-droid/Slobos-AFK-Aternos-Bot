@@ -1,13 +1,13 @@
 {
-  "name": "AFK Bot",
+  "name": "Yukiii is afk",
   "bot-account": {
-    "username": "Slobot00",
+    "username": "Yukiii is afk",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "slobtest1.aternos.me",
-    "port": 27586,
+    "ip": "Zex-SMP.aternos.me",
+    "port": 26284,
     "version": "",
     "try-creative": false
   },
